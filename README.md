@@ -1,5 +1,5 @@
-# Hi 👋, I'm Bugra Basbostanci
-I believe coding is the ultimate tool to turn ideas into reality — focusing on solving real-world problems through clean, modern, and scalable engineering solutions.
+# Hi 👋 I'm Bugra Basbostanci
+I believe coding is the ultimate tool to turn ideas into reality. Focusing on solving real world problems through clean, modern and scalable engineering solutions.
 
 ---
 
