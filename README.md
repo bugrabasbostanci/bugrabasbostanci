@@ -1,4 +1,4 @@
-# Hi 👋 I'm Bugra Basbostanci
+# Hi 👋 I'm Buğra
 I believe coding is the ultimate tool to turn ideas into reality. Focusing on solving real world problems through clean, modern and scalable engineering solutions.
 
 ---
