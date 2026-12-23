@@ -1,5 +1,5 @@
 # Hi 👋 I'm Buğra
-I believe coding is the ultimate tool to turn ideas into reality. Focusing on solving real world problems through clean, modern and scalable engineering solutions.
+I'm a first year Software Engineering student, currently strengthening my fundamentals in C. Previously, I built web projects with Next.js and TypeScript, using AI tools for support.
 
 ---
 
